@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WoolX3D - Shubham Sharma</title>
+  <meta name="description" content="WoolX3D project by Shubham Sharma">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="project-detail-page">
+
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="header-title">
+          <h1>Shubham Sharma</h1>
+          <p>Graphics Engineer</p>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/codeshubham/" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/codeplay9800" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://drive.google.com/file/d/1XWlGjS9Xi9KuRjk9v0XvgAaPuVi2ufGt/view?usp=sharing" class="resume-btn" target="_blank">Resume <i class="fas fa-download"></i></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container container-top">
+    <a href="../index.html#WoolX3D" class="back-button">
+      <i class="fas fa-chevron-left"></i> Go Back
+    </a>
+
+    <div class="project-header">
+      <h2>WoolX3D</h2>
+      <img src="../images/Projects/WoolX3D/Knit_On_SimpleCube_2.png" alt="WoolX3D output example" class="project-banner">
+    </div>
+
+    <div class="project-detail-grid">
+      <div class="detail-card">
+        <h3>Project Info</h3>
+        <div class="info-item">
+          <i class="fas fa-code"></i>
+          <p>C++ MEL Autodesk Maya CSV</p>
+        </div>
+        <div class="info-item">
+          <a href="https://github.com/HandsomeGuys11/WoolX3D" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+          <p><a href="https://github.com/HandsomeGuys11/WoolX3D" class="unstyled-link" target="_blank">Github Link</a></p>
+        </div>
+      </div>
+    </div>
+
+    <section class="project-section">
+      <h3>Overview</h3>
+      <p>WoolX3D is a Maya authoring tool for generating yarn-level stitch geometry directly on polygon meshes. It takes a base mesh, a CSV knitting instruction matrix, and a stitch diameter value, then produces dense knit geometry aligned to the underlying surface.</p>
+      <h4>Goals</h4>
+      <p class="bullet-paragraph">
+        &bull; Reduce the time required to model knit detail by hand.<br>
+        &bull; Support custom and preset knitting patterns through CSV instructions.<br>
+        &bull; Align generated stitch geometry to face normals and mesh topology.<br>
+        &bull; Expose yarn radius controls to tune the perceived fluffiness of the fabric.
+      </p>
+    </section>
+
+    <section class="project-section">
+      <h3>Workflow</h3>
+      <p>The tool is implemented as a C++ Maya plugin with a MEL-based interface. After loading the plugin, the user can open the WoolX3D menu, choose a preset or custom CSV pattern, select scene geometry, adjust the stitch radius, and generate a grouped knit mesh in the scene.</p>
+      <div class="comparison-images">
+        <figure>
+          <img src="../images/Projects/WoolX3D/GUI_2.png" alt="WoolX3D Maya UI">
+          <figcaption>The Maya UI for loading pattern data, selecting geometry, and configuring stitch size.</figcaption>
+        </figure>
+      </div>
+      <div class="comparison-images">
+        <figure>
+          <img src="../images/Projects/WoolX3D/KnittingPatterns_2.png" alt="Knitting pattern matrix">
+          <figcaption>CSV-driven knitting patterns make it possible to author reusable stitch layouts.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <h3>Implementation</h3>
+      <p>The current implementation focuses on face-based placement. Stitch loops are generated per face and positioned using the mesh face center and normal so the knit structure follows the target surface. Radius controls scale the base loop size, while the broader design documents outline planned extensions such as fuller CSV parsing, stitch relaxation, and richer stitch-type support.</p>
+      <div class="comparison-images">
+        <figure>
+          <img src="../images/Projects/WoolX3D/Stitch_Geometry.png" alt="Stitch geometry construction">
+          <figcaption>Generated stitch geometry built from loop primitives aligned to the mesh.</figcaption>
+        </figure>
+      </div>
+      <div class="comparison-images">
+        <figure>
+          <img src="../images/Projects/WoolX3D/Knit_On_SimpleCube_2.png" alt="Knit output on cube">
+          <figcaption>Example output showing yarn-level knit geometry wrapped over a simple mesh.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <h3>Future Work</h3>
+      <p class="bullet-paragraph">
+        &bull; Full CSV instruction parsing for richer stitch semantics.<br>
+        &bull; Row-based stitch mesh classes and improved material presets.<br>
+        &bull; Relaxation and simulation passes for more natural yarn behavior.
+      </p>
+    </section>
+
+    <h4>Checkout GitHub Repository For More Information!</h4>
+    <h4><a href="https://github.com/HandsomeGuys11/WoolX3D" target="_blank">Github Link</a></h4>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&#169; 2025 Shubham Sharma. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

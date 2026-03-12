@@ -111,7 +111,7 @@ document.addEventListener('DOMContentLoaded', function() {
       //     window.location.href = 'SubPages/PBR_EnvironmentMaps.html';
       //   }, 500);
       // }
-      const projectIds = ['PathTracer', 'CurveEditor', 'DeferredShading', 'Minecraft', 'Flocking', 'Kinematics', 'PBR_PointLight', 'PBR_EnvironmentMaps'];
+      const projectIds = ['PathTracer', 'CurveEditor', 'DeferredShading', 'Minecraft', 'Flocking', 'Kinematics', 'PBR_PointLight', 'PBR_EnvironmentMaps', 'WoolX3D'];
 
       if (projectIds.includes(projectId)) {
         // Start transition animation
@@ -133,7 +133,7 @@ document.addEventListener('DOMContentLoaded', function() {
   //     pageTransition.classList.remove('slide-out');
   //   }, 500);
   // }
-  const projectIds = ['PathTracer', 'CurveEditor', 'DeferredShading', 'Minecraft', 'Flocking', 'Kinematics', 'PBR_PointLight', 'PBR_EnvironmentMaps'];
+  const projectIds = ['PathTracer', 'CurveEditor', 'DeferredShading', 'Minecraft', 'Flocking', 'Kinematics', 'PBR_PointLight', 'PBR_EnvironmentMaps', 'WoolX3D'];
 
   // // Handle back navigation with animation if coming from project page
   // if (projectIds.some(id => document.referrer.includes(`SubPages/${id}.html`))) {
