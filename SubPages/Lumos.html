@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumos - Shubham Sharma</title>
+  <meta name="description" content="Lumos project by Shubham Sharma">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="project-detail-page">
+
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="header-title">
+          <h1>Shubham Sharma</h1>
+          <p>Graphics Engineer</p>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/codeshubham/" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/codeplay9800" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://drive.google.com/file/d/1XWlGjS9Xi9KuRjk9v0XvgAaPuVi2ufGt/view?usp=sharing" class="resume-btn" target="_blank">Resume <i class="fas fa-download"></i></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container container-top">
+    <a href="../index.html#Lumos" class="back-button">
+      <i class="fas fa-chevron-left"></i> Go Back
+    </a>
+
+    <div class="project-header">
+      <h2>Lumos</h2>
+      <img src="../images/Projects/Lumos/Screenshot_2026-03-11_174314.png" alt="Lumos gameplay screenshot" class="project-banner">
+    </div>
+
+    <div class="project-detail-grid">
+      <div class="detail-card">
+        <h3>Project Info</h3>
+        <div class="info-item">
+          <i class="fas fa-code"></i>
+          <p>Unreal Engine 5 C++ Blueprints Multiplayer</p>
+        </div>
+        <div class="info-item">
+          <a href="https://github.com/jsevamo/Lumos" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+          <p><a href="https://github.com/jsevamo/Lumos" class="unstyled-link" target="_blank">Github Link</a></p>
+        </div>
+      </div>
+    </div>
+
+    <section class="project-section">
+      <h3>Overview</h3>
+      <p>Lumos is a 3D co-operative RPG built in Unreal Engine 5 around asymmetric multiplayer roles. One player controls a third-person knight focused on direct combat, while the second player controls a top-down mage who activates lights across the level to reveal enemies and support survival.</p>
+      <h4>Core Loop</h4>
+      <p class="bullet-paragraph">
+        &bull; The mage manages light resources and activates lit areas across the map.<br>
+        &bull; The knight clears enemies that can only be seen inside those illuminated zones.<br>
+        &bull; The team survives escalating enemy waves while pickups and resources spawn over time.<br>
+        &bull; Success depends on tight coordination between visibility control and combat execution.
+      </p>
+    </section>
+
+    <section class="project-section">
+      <h3>Visual Direction</h3>
+      <p>The project is built around synchronized viewpoints, with the mage controlling the battlefield from above and the knight capitalizing on lit spaces in direct combat. The updated presentation materials make that role contrast much clearer than the original single-character thumbnail.</p>
+      <div class="comparison-images">
+        <figure>
+          <img src="../images/Projects/Lumos/Screenshot_2026-03-11_174314.png" alt="Lumos split-view gameplay">
+          <figcaption>Split-view gameplay showing the mage's top-down control and the knight's third-person combat role.</figcaption>
+        </figure>
+      </div>
+      <div class="comparison-images">
+        <figure>
+          <img src="../images/Projects/Lumos/Screenshot_2026-03-11_174603.png" alt="Lumos combat encounter">
+          <figcaption>When the team loses control of lighting and spacing, close-quarters combat becomes significantly more dangerous.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <h3>Characters and Roles</h3>
+      <p>The knight and mage are designed as complementary roles rather than mirrored player classes. The knight is the frontline damage dealer, while the mage shapes visibility and control space by activating light sources that expose otherwise hidden enemies.</p>
+      <div class="comparison-images">
+        <figure>
+          <img src="../images/Projects/Lumos/Screenshot_2026-03-11_174923.png" alt="Lumos knight portrait">
+          <figcaption>The knight handles direct melee combat in lit zones.</figcaption>
+        </figure>
+      </div>
+      <div class="comparison-images">
+        <figure>
+          <img src="../images/Projects/Lumos/Screenshot_2026-03-11_174915.png" alt="Lumos mage portrait">
+          <figcaption>The mage supports the team by revealing threats and controlling the battlefield through light.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <h3>Networking and Systems</h3>
+      <p>The project uses Unreal Engine 5's built-in networking with a lightweight C++ gameplay layer handling role assignment, lobby travel, and replicated match state. The system maps each connected player to either the knight or mage role, spawns the appropriate pawn, tracks waves survived, and transitions players between the lobby, gameplay level, and outro scene.</p>
+    </section>
+
+    <section class="project-section">
+      <h3>Implementation</h3>
+      <p>The repository is an Unreal Engine C++ project backed by extensive Blueprint gameplay logic. The C++ module provides multiplayer scaffolding through systems such as the game instance, game mode, game state, and player state, while Blueprints drive character behavior, UI, enemy logic, interactions, and level presentation.</p>
+      <p class="bullet-paragraph">
+        &bull; Asymmetric multiplayer character selection and role-aware spawning.<br>
+        &bull; Replicated wave progression and shared match state.<br>
+        &bull; Random spawning of enemies, light energy, health, and shield pickups.<br>
+        &bull; Blueprint-authored gameplay systems layered over a C++ networking foundation.
+      </p>
+    </section>
+
+    <section class="project-section">
+      <h3>Tech Stack</h3>
+      <p class="bullet-paragraph">
+        &bull; Unreal Engine 5.0<br>
+        &bull; C++ gameplay and networking systems<br>
+        &bull; Blueprints for moment-to-moment gameplay and presentation<br>
+        &bull; Networked co-op flow with lobby, gameplay, and outro map transitions
+      </p>
+    </section>
+
+    <section class="project-section">
+      <h3>Trailer</h3>
+      <p><a href="https://vimeo.com/784165780?fl=pl&fe=vl" target="_blank">Watch the Lumos gameplay trailer</a></p>
+    </section>
+
+    <h4>Checkout GitHub Repository For More Information!</h4>
+    <h4><a href="https://github.com/jsevamo/Lumos" target="_blank">Github Link</a></h4>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&#169; 2025 Shubham Sharma. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
