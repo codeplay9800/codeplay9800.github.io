@@ -6,119 +6,17 @@ document.addEventListener('DOMContentLoaded', function() {
   // Project card click event for page transitions
   const projectCards = document.querySelectorAll('.project-card');
   const pageTransition = document.querySelector('.page-transition');
-  
+  const projectIds = ['PathTracer', 'CurveEditor', 'DeferredShading', 'Minecraft', 'Flocking', 'Kinematics', 'PBR_PointLight', 'PBR_EnvironmentMaps', 'WoolX3D', 'Lumos'];
+
   projectCards.forEach(card => {
     card.addEventListener('click', function(e) {
       e.preventDefault();
       const projectId = this.getAttribute('data-project');
-      
-      // Only handle the slide transition for the Bug Shooter project for now
-      // if (projectId === 'PathTracer') {
-      //   // Start transition animation
-      //   pageTransition.classList.add('slide-in');
-      //   card.classList.add('slide-out');
-        
-      //   // After animation completes, navigate to the project detail page
-      //   setTimeout(() => {
-      //     window.location.href = 'SubPages/PathTracer.html';
-      //   }, 500);
-      // }
-
-      // if (projectId === 'PathTracer') {
-      //   // Start transition animation
-      //   pageTransition.classList.add('slide-in');
-      //   card.classList.add('slide-out');
-        
-      //   // After animation completes, navigate to the project detail page
-      //   setTimeout(() => {
-      //     window.location.href = 'SubPages/PathTracer.html';
-      //   }, 500);
-      // }
-
-      // if (projectId === 'CurveEditor') {
-      //   // Start transition animation
-      //   pageTransition.classList.add('slide-in');
-      //   card.classList.add('slide-out');
-        
-      //   // After animation completes, navigate to the project detail page
-      //   setTimeout(() => {
-      //     window.location.href = 'SubPages/CurveEditor.html';
-      //   }, 500);
-      // }
-
-      // if (projectId === 'DeferredShading') {
-      //   // Start transition animation
-      //   pageTransition.classList.add('slide-in');
-      //   card.classList.add('slide-out');
-        
-      //   // After animation completes, navigate to the project detail page
-      //   setTimeout(() => {
-      //     window.location.href = 'SubPages/DeferredShading.html';
-      //   }, 500);
-      // }
-
-      // if (projectId === 'Minecraft') {
-      //   // Start transition animation
-      //   pageTransition.classList.add('slide-in');
-      //   card.classList.add('slide-out');
-        
-      //   // After animation completes, navigate to the project detail page
-      //   setTimeout(() => {
-      //     window.location.href = 'SubPages/Minecraft.html';
-      //   }, 500);
-      // }
-
-      // if (projectId === 'Flocking') {
-      //   // Start transition animation
-      //   pageTransition.classList.add('slide-in');
-      //   card.classList.add('slide-out');
-        
-      //   // After animation completes, navigate to the project detail page
-      //   setTimeout(() => {
-      //     window.location.href = 'SubPages/Flocking.html';
-      //   }, 500);
-      // }
-
-      // if (projectId === 'Kinematics') {
-      //   // Start transition animation
-      //   pageTransition.classList.add('slide-in');
-      //   card.classList.add('slide-out');
-        
-      //   // After animation completes, navigate to the project detail page
-      //   setTimeout(() => {
-      //     window.location.href = 'SubPages/Kinematics.html';
-      //   }, 500);
-      // }
-
-      // if (projectId === 'PBR_PointLight') {
-      //   // Start transition animation
-      //   pageTransition.classList.add('slide-in');
-      //   card.classList.add('slide-out');
-        
-      //   // After animation completes, navigate to the project detail page
-      //   setTimeout(() => {
-      //     window.location.href = 'SubPages/PBR_PointLight.html';
-      //   }, 500);
-      // }
-
-      // if (projectId === 'PBR_EnvironmentMaps') {
-      //   // Start transition animation
-      //   pageTransition.classList.add('slide-in');
-      //   card.classList.add('slide-out');
-        
-      //   // After animation completes, navigate to the project detail page
-      //   setTimeout(() => {
-      //     window.location.href = 'SubPages/PBR_EnvironmentMaps.html';
-      //   }, 500);
-      // }
-      const projectIds = ['PathTracer', 'CurveEditor', 'DeferredShading', 'Minecraft', 'Flocking', 'Kinematics', 'PBR_PointLight', 'PBR_EnvironmentMaps', 'WoolX3D', 'Lumos'];
 
       if (projectIds.includes(projectId)) {
-        // Start transition animation
         pageTransition.classList.add('slide-in');
         card.classList.add('slide-out');
-        
-        // After animation completes, navigate to the project detail page
+
         setTimeout(() => {
           window.location.href = `SubPages/${projectId}.html`;
         }, 500);
@@ -126,32 +24,13 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
 
-  // Handle back navigation with animation if coming from project page
-  // if (document.referrer.includes('SubPages/PathTracer.html')){
-  //   pageTransition.classList.add('slide-out');
-  //   setTimeout(() => {
-  //     pageTransition.classList.remove('slide-out');
-  //   }, 500);
-  // }
-  const projectIds = ['PathTracer', 'CurveEditor', 'DeferredShading', 'Minecraft', 'Flocking', 'Kinematics', 'PBR_PointLight', 'PBR_EnvironmentMaps', 'WoolX3D', 'Lumos'];
-
-  // // Handle back navigation with animation if coming from project page
-  // if (projectIds.some(id => document.referrer.includes(`SubPages/${id}.html`))) {
-  //   pageTransition.classList.add('slide-out');
-  //   setTimeout(() => {
-  //     pageTransition.classList.remove('slide-out');
-  //     // const projectId = projectIds.find(id => document.referrer.includes(`SubPages/${id}.html`));
-  //     // window.location.href = `index.html#${projectId}`;
-  //   }, 500);
-  // }
-
   // Smooth scrolling for navigation links
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
       e.preventDefault();
       const targetId = this.getAttribute('href');
       if (targetId === '#') return;
-      
+
       const targetElement = document.querySelector(targetId);
       if (targetElement) {
         window.scrollTo({
@@ -173,77 +52,35 @@ function initCarousel() {
   const dots = carousel.querySelectorAll('.carousel-dot');
   const prevBtn = carousel.querySelector('.carousel-prev');
   const nextBtn = carousel.querySelector('.carousel-next');
-  
+
   let currentSlide = 0;
   let slideInterval;
-  const slideDelay = 5000; // 5 seconds per slide
-  
-  // Set initial slide position
+  const slideDelay = 5000;
+
   updateSlidePosition();
-  
-  // Start automatic slideshow
   startSlideshow();
-  
-  // Pause slideshow on hover
-  carousel.addEventListener('mouseenter', () => {
-    clearInterval(slideInterval);
-  });
-  
-  carousel.addEventListener('mouseleave', () => {
-    startSlideshow();
-  });
-  
-  // Next and Previous button functionality
-  if (nextBtn) {
-    nextBtn.addEventListener('click', () => {
-      goToNextSlide();
-    });
-  }
-  
-  if (prevBtn) {
-    prevBtn.addEventListener('click', () => {
-      goToPrevSlide();
-    });
-  }
-  
-  // Dot navigation
+
+  carousel.addEventListener('mouseenter', () => { clearInterval(slideInterval); });
+  carousel.addEventListener('mouseleave', () => { startSlideshow(); });
+
+  if (nextBtn) nextBtn.addEventListener('click', goToNextSlide);
+  if (prevBtn) prevBtn.addEventListener('click', goToPrevSlide);
+
   dots.forEach((dot, index) => {
-    dot.addEventListener('click', () => {
-      goToSlide(index);
-    });
+    dot.addEventListener('click', () => { goToSlide(index); });
   });
-  
+
   function updateSlidePosition() {
     carouselInner.style.transform = `translateX(-${currentSlide * 100}%)`;
-    
-    // Update active dot
     dots.forEach((dot, index) => {
       dot.classList.toggle('active', index === currentSlide);
     });
   }
-  
-  function goToSlide(index) {
-    currentSlide = index;
-    updateSlidePosition();
-  }
-  
-  function goToNextSlide() {
-    currentSlide = (currentSlide + 1) % slides.length;
-    updateSlidePosition();
-  }
-  
-  function goToPrevSlide() {
-    currentSlide = (currentSlide - 1 + slides.length) % slides.length;
-    updateSlidePosition();
-  }
-  
-  function startSlideshow() {
-    // Clear any existing interval
-    clearInterval(slideInterval);
-    
-    // Start a new interval
-    slideInterval = setInterval(goToNextSlide, slideDelay);
-  }
+
+  function goToSlide(index) { currentSlide = index; updateSlidePosition(); }
+  function goToNextSlide() { currentSlide = (currentSlide + 1) % slides.length; updateSlidePosition(); }
+  function goToPrevSlide() { currentSlide = (currentSlide - 1 + slides.length) % slides.length; updateSlidePosition(); }
+  function startSlideshow() { clearInterval(slideInterval); slideInterval = setInterval(goToNextSlide, slideDelay); }
 }
 
 particlesJS("particles-js", {
@@ -257,10 +94,10 @@ particlesJS("particles-js", {
       "move": { "enable": true, "speed": 2 }
   },
   "interactivity": {
-      "detect_on": "canvas",  // Ensure this is set to "canvas"
+      "detect_on": "canvas",
       "events": {
-          "onhover": { "enable": true, "mode": "grab" }, // Hover interaction
-          "onclick": { "enable": true, "mode": "push" }, // Click interaction
+          "onhover": { "enable": true, "mode": "grab" },
+          "onclick": { "enable": true, "mode": "push" },
           "resize": true
       },
       "modes": {
